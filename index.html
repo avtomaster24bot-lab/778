@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>AvtoMaster24 — Онлайн-сервис для СТО и автозапчастей</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="antialiased bg-gray-50 text-gray-900">
+  <!-- Header -->
+  <header class="bg-white shadow">
+    <div class="max-w-6xl mx-auto flex items-center justify-between p-4">
+      <div class="flex items-center gap-3">
+        <!-- Логотип (иконка авто) -->
+        <div class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-600 text-white text-2xl shadow-sm border border-gray-200">
+          🚗
+        </div>
+        <div>
+          <div class="text-lg font-bold text-blue-600">AvtoMaster24</div>
+          <div class="text-xs text-gray-500">
+            Онлайн-сервис для СТО, мастеров и автозапчастей
+          </div>
+        </div>
+      </div>
+      <nav class="hidden md:flex gap-6 text-gray-700">
+        <a href="#for-clients" class="hover:text-blue-600">Клиентам</a>
+        <a href="#for-garages" class="hover:text-blue-600">СТО</a>
+        <a href="#how" class="hover:text-blue-600">Как это работает</a>
+        <a href="#contacts" class="hover:text-blue-600">Контакты</a>
+      </nav>
+      <div class="flex items-center gap-3">
+        <a href="#for-garages" class="px-2 py-2 border border-orange-400 text-orange-500 rounded-full font-medium hover:bg-orange-50">Добавить СТО</a>
+        <a href="#for-clients" class="px-2 py-2 bg-blue-600 text-white rounded-full font-medium hover:bg-blue-700">Найти СТО</a>
+      </div>
+    </div>
+  </header>
+  <!-- Hero -->
+  <section class="bg-gradient-to-r from-blue-600 to-indigo-700 text-white py-20">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h1 class="text-4xl md:text-5xl font-extrabold leading-tight">
+          AvtoMaster24 — всё для вашего авто в одном месте
+        </h1>
+        <p class="mt-4 text-lg text-blue-100">
+          Найди ближайшее СТО, мастера, эвакуатор, запчасти и авторазбор — всё в Telegram-боте.  
+          Удобно для владельцев авто и выгодно для автосервисов.
+        </p>
+        <div class="mt-6 flex gap-3">
+          <a href="https://t.me/AvtoMaster_24_bot" target="_blank"
+            class="px-6 py-3 bg-orange-400 text-white rounded-full font-semibold shadow hover:brightness-95">
+            🚗 Перейти в бот
+          </a>
+          <a href="#for-garages" class="px-6 py-3 border border-white/30 rounded-full text-white hover:bg-white/10">
+            Для СТО
+          </a>
+        </div>
+      </div>
+      <div class="bg-white rounded-xl p-6 shadow text-gray-800">
+        <h3 class="text-xl font-semibold mb-4">Записаться сейчас</h3>
+        <p class="text-gray-600 mb-4 text-sm">
+          Чтобы записаться или вызвать эвакуатор — просто открой бота AvtoMaster24. Всё работает автоматически.
+        </p>
+        <a href="https://t.me/AvtoMaster_24_bot" target="_blank"
+          class="block w-full bg-blue-600 text-white text-center py-3 rounded font-semibold hover:bg-blue-700 transition">
+          🚘 Открыть Telegram-бот
+        </a>
+      </div>
+    </div>
+  </section>
+  <!-- Features -->
+  <section class="max-w-6xl mx-auto px-4 py-12">
+    <h2 class="text-2xl font-bold text-center mb-8">Что даёт AvtoMaster24</h2>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="text-3xl mb-3">🔎</div>
+        <h4 class="font-semibold mb-2">Поиск СТО и автозапчастей</h4>
+        <p class="text-gray-600 text-sm">Найди ближайшие СТО, мастеров, эвакуатор и авторазбор с отзывами и свободными местами.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="text-3xl mb-3">📅</div>
+        <h4 class="font-semibold mb-2">Онлайн-запись</h4>
+        <p class="text-gray-600 text-sm">Запишись за пару минут и получи уведомление — тебя уже ждут!</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow">
+        <div class="text-3xl mb-3">🛠</div>
+        <h4 class="font-semibold mb-2">Все услуги в одном месте</h4>
+        <p class="text-gray-600 text-sm">ТО, ремонт, запчасти, авторазборы, эвакуатор — всё через Telegram-бота.</p>
+      </div>
+    </div>
+  </section>
+  <!-- For garages -->
+  <section id="for-garages" class="bg-blue-50 py-12">
+    <div class="max-w-6xl mx-auto px-4 grid md:grid-cols-2 gap-8 items-center">
+      <div>
+        <h3 class="text-2xl font-bold mb-4">Для автосервисов и мастеров</h3>
+        <p class="text-gray-700 mb-4">
+          Подключитесь через Telegram-бот: зарегистрируйте свой сервис, добавьте услуги и начните получать клиентов уже сегодня!
+        </p>
+        <a href="https://t.me/AvtoMaster_24_bot" target="_blank"
+          class="inline-block px-6 py-3 bg-orange-400 text-white rounded-full font-semibold shadow hover:brightness-95">
+          🚀 Зарегистрировать СТО в боте
+        </a>
+      </div>
+<h2 class="text-center text-2xl font-bold text-gray-800 my-6">
+  Пример профиля СТО
+</h2>
+<!-- Карточка СТО -->
+<div class="bg-white rounded-2xl shadow-xl overflow-hidden">
+  <div class="bg-cover bg-center h-48"
+       style="background-image: url('https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1200&q=80');">
+  </div>
+  <div class="p-5">
+    <div class="flex items-center mb-4">
+      <div class="w-10 h-10 flex items-center justify-center rounded-full bg-blue-600 text-white text-2xl mr-3">
+        🚗
+      </div>
+      <div>
+        <h2 class="text-xl font-bold text-gray-800">СТО «AutoHaus»</h2>
+        <p class="text-sm text-gray-500">Проверенный партнёр AvtoMaster24</p>
+      </div>
+    </div>
+    <p class="text-gray-600 mb-4 text-sm leading-relaxed">
+      Ремонт подвески, диагностика, сварочные работы, геометрия, замена масел. Быстро, качественно и с гарантией.
+    </p>
+    <div class="text-sm text-gray-500 space-y-1 mb-4">
+      <p>📍 Талдыкорган, <div class="space-y-2">
+  <p class="text-lg font-semibold">📍 Адрес:</p>
+  <p>ул. Кунаева 20 "Б", г. Талдыкорган</p>
+  <a
+  </a>
+</div></p>
+      <p>📞 +7 775 327 35 41</p>
+      <p>⏰ Пн–Пт: 09:00 – 18:00</p>
+      <p>⏰ Сб: 09:00 – 16:00</p>
+      <p>❌ Вс: выходной</p>
+    </div>
+    <div class="flex gap-3">
+      <a href="tel:+77973273541"
+         class="flex-1 text-center bg-blue-600 text-white py-2 rounded-xl font-semibold hover:bg-blue-700 transition">
+        Позвонить
+      </a>
+      <a href="https://www.google.com/maps/search/?api=1&query=X9W8%2BPJ+Талдыкорган"
+         target="_blank"
+         class="flex-1 text-center bg-gray-100 text-gray-800 py-2 rounded-xl font-semibold hover:bg-gray-200 transition">
+        На карте
+      </a>
+    </div>
+  </div>
+</div>
+  <!-- Остальная часть (как у тебя) -->
+  <section id="for-clients" class="py-16 bg-white">
+    <div class="max-w-4xl mx-auto px-4 text-center">
+      <h3 class="text-2xl font-bold mb-4">Для владельцев авто</h3>
+      <p class="text-gray-700 mb-6 text-lg">
+        Устали звонить в разные СТО и искать, где свободно? Через нашего Telegram-бота вы можете:
+      </p>
+      <ul class="text-left inline-block mb-6 text-gray-700 space-y-2">
+        <li>✅ Найти ближайшее СТО или мастера</li>
+        <li>✅ Заказать эвакуатор</li>
+        <li>✅ Узнать цены и время приёма</li>
+        <li>✅ Получить напоминания о заявках</li>
+        <li>✅ Найти новые запчасти или авторазбор</li>
+      </ul>
+      <a href="https://t.me/AvtoMaster_24_bot" target="_blank"
+        class="inline-block px-8 py-4 bg-blue-600 text-white rounded-full font-semibold text-lg shadow hover:bg-blue-700 transition">
+        🚗 Открыть Telegram-бот и записаться
+      </a>
+    </div>
+  </section>
+  <section id="how" class="max-w-6xl mx-auto px-4 py-12">
+    <h3 class="text-2xl font-bold text-center mb-8">Как это работает — 3 шага</h3>
+    <div class="grid md:grid-cols-3 gap-6">
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <div class="text-4xl mb-3">1</div>
+        <h4 class="font-semibold mb-2">Вы выбираете услугу</h4>
+        <p class="text-gray-600 text-sm">В Telegram-боте укажите город, марку авто и нужную услугу.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <div class="text-4xl mb-3">2</div>
+        <h4 class="font-semibold mb-2">СТО или магазин принимает заявку</h4>
+        <p class="text-gray-600 text-sm">Вашу заявку получает подходящее СТО или мастер.</p>
+      </div>
+      <div class="bg-white p-6 rounded-xl shadow text-center">
+        <div class="text-4xl mb-3">3</div>
+        <h4 class="font-semibold mb-2">Вы получаете услугу</h4>
+        <p class="text-gray-600 text-sm">Приезжаете в назначенное время — всё подтверждено и готово.</p>
+      </div>
+    </div>
+  </section>
+  <section id="contacts" class="max-w-6xl mx-auto px-4 py-12 text-center">
+    <h3 class="text-2xl font-bold mb-4">Контакты</h3>
+    <p class="text-gray-700 mb-4">
+      Email:
+      <a href="mailto:AvtoMaster24bot@gmail.com" class="text-blue-600 hover:underline">
+        AvtoMaster24bot@gmail.com
+      </a>
+    </p>
+    <div class="mt-4 flex justify-center gap-3">
+      <a href="#" class="px-4 py-2 border rounded-full hover:bg-gray-100">TikTok</a>
+      <a href="#" class="px-4 py-2 border rounded-full hover:bg-gray-100">YouTube</a>
+      <a href="#" class="px-4 py-2 border rounded-full hover:bg-gray-100">Instagram</a>
+    </div>
+  </section>
+  <footer class="bg-gray-900 text-gray-400 py-6">
+    <div class="max-w-6xl mx-auto px-4 text-center">
+      <div class="mb-2">© 2025 AvtoMaster24 — Все права защищены</div>
+      <div class="text-sm">
+        Разработка и поддержка: <span class="text-white font-medium">AvtoMaster24 Team</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
